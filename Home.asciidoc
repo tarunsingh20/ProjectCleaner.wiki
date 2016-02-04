@@ -1,6 +1,7 @@
 Welcome to the Project Cleaner v1.0 wiki!
 
-Many times developers have to share a Visual Studio Project or upload it to a portal. This becomes a cumbersome task sometimes considering there are lot of files and folders that should be excluded from the project. This includes:
+Many times developers have to share a Visual Studio Project or upload it to a portal. This becomes a cumbersome task sometimes considering there are lot of files and folders that should be excluded from the project. 
+This includes:
 1) bin & object folders
 2) TestResults folders
 3) UpgradeReport_Files
