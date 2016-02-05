@@ -1,14 +1,6 @@
 Welcome to the Project Cleaner v1.0 wiki!
 
-Many times developers have to share a Visual Studio Project or upload it to a portal. This becomes a cumbersome task sometimes considering there are lot of files and folders that should be excluded from the project. 
-This includes:
-1. bin & object folders
-2. TestResults folders
-3. UpgradeReport_Files
-4. Source Control Bindings
-5. User specific files such as .webinfo, .suo, .user etc
-
-The Project Cleaner tool provides a configurable mechanism to cleanup a project solution and zip it on demand for sharing it across. While the tool is directed at Visual Studio Projects, it can be easily altered and configured to work with any project type - even non Microsoft technologies.
+Many times developers have to share a Visual Studio Project or upload it to a portal. This becomes a cumbersome task sometimes considering there are lot of files and folders that should be excluded from the project. The Project Cleaner tool provides a configurable mechanism to cleanup a project solution and zip it on demand for sharing it across. While the tool is directed at Visual Studio Projects, it can be easily altered and configured to work with any project type - even non Microsoft technologies.
 
 Please refer to the user guide for more information. The installer and user guide are available in the Release documents. 
 
